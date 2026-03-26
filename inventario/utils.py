@@ -1,0 +1,1 @@
+#funciones auxiliares para el programa de inventario
